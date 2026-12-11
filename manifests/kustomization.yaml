@@ -8,32 +8,32 @@ kind: Kustomization
 namespace: clearledger
 
 resources:
-  - namespace.yaml
-  - ingress.yaml
-  - auth-service/deployment.yaml
-  - auth-service/service.yaml
-  - auth-service/secret.yaml
-  - ledger-service/deployment.yaml
-  - ledger-service/service.yaml
-  - ledger-service/secret.yaml
-  - notification-service/deployment.yaml
-  - notification-service/service.yaml
-  - frontend/deployment.yaml
-  - postgres/postgres.yaml
-  - postgres/postgres-secret.yaml
-  - redis/redis.yaml
-  - rbac/rbac.yaml
+- namespace.yaml
+- ingress.yaml
+- auth-service/deployment.yaml
+- auth-service/service.yaml
+- auth-service/secret.yaml
+- ledger-service/deployment.yaml
+- ledger-service/service.yaml
+- ledger-service/secret.yaml
+- notification-service/deployment.yaml
+- notification-service/service.yaml
+- frontend/deployment.yaml
+- postgres/postgres.yaml
+- postgres/postgres-secret.yaml
+- redis/redis.yaml
+- rbac/rbac.yaml
 
 images:
-  - name: clearledger/auth-service
-    newName: docker.io/mouslycode/clearledger-auth-service
-    newTag: v0.1.0
-  - name: clearledger/ledger-service
-    newName: docker.io/mouslycode/clearledger-ledger-service
-    newTag: v0.1.0
-  - name: clearledger/notification-service
-    newName: docker.io/mouslycode/clearledger-notification-service
-    newTag: v0.1.0
-  - name: clearledger/frontend
-    newName: docker.io/mouslycode/clearledger-frontend
-    newTag: v0.1.0
+- name: clearledger/auth-service
+  newName: docker.io/mouslycode/clearledger-auth-service
+  newTag: b2f6d8ddfd31bff3bd4037e7170a44205cfb99e1
+- name: clearledger/frontend
+  newName: docker.io/mouslycode/clearledger-frontend
+  newTag: b2f6d8ddfd31bff3bd4037e7170a44205cfb99e1
+- name: clearledger/ledger-service
+  newName: docker.io/mouslycode/clearledger-ledger-service
+  newTag: b2f6d8ddfd31bff3bd4037e7170a44205cfb99e1
+- name: clearledger/notification-service
+  newName: docker.io/mouslycode/clearledger-notification-service
+  newTag: b2f6d8ddfd31bff3bd4037e7170a44205cfb99e1
